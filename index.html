@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snaeland - Travel Adventures</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top:0; left:0; right:0; bottom:0;
+      background: rgba(0,0,0,0.4);
+    }
+
+    header .content {
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    header button {
+      padding: 12px 24px;
+      border: none;
+      background: #fff;
+      color: #333;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    header button:hover {
+      background: #f1f1f1;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    .stats div h2 {
+      font-size: 2rem;
+      color: #222;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 2rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card .info {
+      padding: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 40px 10%;
+      text-align: center;
+    }
+
+    footer h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    footer button {
+      margin-top: 1rem;
+      padding: 12px 24px;
+      border: none;
+      background: #fff;
+      color: #222;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    footer p {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+
+    @media(max-width:768px){
+      header h1 {
+        font-size: 1.8rem;
+      }
+      .stats {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <div class="content">
+      <h1>Discover the World, One Adventure at a Time</h1>
+      <button>Start Exploring</button>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section>
+    <h2>It all began with a single journey...</h2>
+    <p>
+       A trip of road to heaven.Our story began in the land of fire and ice—an 
+       extraordinary destination that revealed the true essence of travel and exploration.
+    </p>
+
+    <div class="stats">
+      <div>
+        <h2>82%</h2>
+        <p>Customer Satisfaction</p>
+      </div>
+      <div>
+        <h2>52+</h2>
+        <p>Countries Explored</p>
+      </div>
+      <div>
+        <h2>180+</h2>
+        <p>Tours Worldwide</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section>
+    <h2>Fuel Your Spirit with Thrilling Adventures</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1000&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=80" alt="">
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section>
+    <h2>Choose our expertly crafted packages</h2>
+    <div class="packages">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?auto=format&fit=crop&w=1000&q=80" alt="">
+        <div class="info">
+          <h3>Catching the forest</h3>
+          <p>It all began in a serene forest, where the whispers of nature awakened our passion for travel.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80" alt="">
+        <div class="info">
+          <h3>Road to heaven</h3>
+          <p>Hit the open road and uncover Iceland’s hidden gems at your own pace.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80" alt="">
+        <div class="info">
+          <h3>Beauty of beach</h3>
+          <p>It all began in a serene forest, where the whispers of nature awakened our passion for travel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <h2>Find the perfect trip for you</h2>
+    <button>Get Started</button>
+    <p>&copy; 2025 Snaeland Travel | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
